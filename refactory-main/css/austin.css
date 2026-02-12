@@ -1,0 +1,14 @@
+p {
+
+border-style: dotted;
+border-left-style: solid;
+border-bottom: 5px solid red;
+border-radius: 40px;
+
+margin-bottom: 50px;
+/* this is how you add outside elements border*/
+
+/* padding creates space inside the elements borders*/
+padding-left: 10px;
+/* all in box model section w3*/
+}

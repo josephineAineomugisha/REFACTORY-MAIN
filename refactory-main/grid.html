@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/bootstrap-5.3.6-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="/css/overrider.css">
+</head>
+<!--grid helps you specficially specify where your content appears on your page. it is part of bootstrap so you have to make sure you have loaded it -->
+<!--also helps to customize website to look different on different device sizes-->
+
+<body>
+    <!--inside containers you find rows inside rows you find columns-->
+    <!--container is dad row is mum col is kids-->
+    <!--container controls width of page by adding margins but if you use fluid it fills the page-->
+    <div class="container">
+        <div class="row">
+            <div class="col">Left column</div>
+            <div class="col">Right column</div>
+        </div>
+    </div>
+    <!--in bootstrap documentation inder grid section they provide class names-->
+    <!--depending on the design you determine which one you use-->
+    <!-- purpose of row is to contain one or more columns so do not put any content in row. Content goes in cols-->
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-4">
+                <p>abcdefgh can you understand the way that these things affect the size proportion</p>
+            </div>
+            <div class="col-8">
+                <p>abcdefgh can you understand the way that these things affect the size proportion</p>
+            </div>
+        </div>
+    </div>
+    <!--wrapping happens when theres no more space so you go to the next row basically cauase there is no space-->
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-4">
+                <p>abcdefgh can you understand the way that these things affect the size proportion</p>
+            </div>
+            <div class="col-4">
+                <p>abcdefgh can you understand the way that these things affect the size proportion</p>
+            </div>
+            <div class="col-4">
+                <p>abcdefgh can you understand the way that these things affect the size proportion</p>
+            </div>
+            <div class="col-4">
+                <p>abcdefgh can you understand the way that these things affect the size proportion</p>
+            </div>
+            <div class="col-4">
+                <p>abcdefgh can you understand the way that these things affect the size proportion</p>
+            </div>
+            <div class="col-4">
+                <p>abcdefgh can you understand the way that these things affect the size proportion</p>
+            </div>
+            <div class="col-4">
+                <p>abcdefgh can you understand the way that these things affect the size proportion</p>
+            </div>
+            <div class="col-4">
+                <p>abcdefgh can you understand the way that these things affect the size proportion</p>
+            </div>
+            <div class="col-4">
+                <p>abcdefgh can you understand the way that these things affect the size proportion</p>
+            </div>
+        </div>
+        <h1>Breakpoints</h1>
+        <!--breakpoints are predefined screen widths at which the layout changes/breaks to accomodate diff devices. Breakpoints allow you to design responsive layouts that look good on all devices-->
+
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 lg-8">
+                    <h3>large 4 medium 6</h3>
+                    <p> abcdefgh can you understand the way that these things affect the size proportion</p>
+                </div>
+                <div class="col-lg-4 col-md-6 lg-8">
+                    <h3>large 4 medium 6</h3>
+                    <p> abcdefgh can you understand the way that these things affect the size proportion</p>
+                </div>
+                <div class="col-lg-4 col-md-6 lg-4">
+                    <h3>large 4 medium 6</h3>
+                    <p> abcdefgh can you understand the way that these things affect the size proportion</p>
+                </div>
+            </div>
+        </div>
+
+        
+
+
+        <script src="/css/bootstrap-5.3.6-dist/js/bootstrap.bundle.js"></script>
+</body>
+
+</html>

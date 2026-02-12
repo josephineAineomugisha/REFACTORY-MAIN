@@ -1,0 +1,28 @@
+body {
+    text-align: right;
+}
+
+.alert-primary {
+    background-color: black;
+}
+
+#buddy {
+    margin: 0px 10px 0px;
+}
+ /*visual understanding */
+
+ .row {
+    border: 5px dotted orange;
+ }
+
+ .col { 
+    border: 2px solid red;
+ }
+
+ .container {
+    border: 10px dashed purple;
+ }
+
+ .container-fluid {
+    border: 10px dashed blue;
+ }

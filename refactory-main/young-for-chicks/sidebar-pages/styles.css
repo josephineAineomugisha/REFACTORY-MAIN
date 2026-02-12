@@ -1,0 +1,39 @@
+/* --- layout -------------------------------------------------- */
+body {
+  margin: 0;
+  display: flex;  /*means display moving from left to right, side by side             /* sidebar + page content */
+  min-height: 100vh; /* entire height of page: mobile, desktop etc. 50vh is half the screen*/
+  font-family: system-ui, sans-serif;
+}
+
+.sidebar {
+  width: 240px; 
+  background: #222;
+  color: #eee;
+  padding: 1rem;
+}
+
+.sidebar a {
+  display: block; /* means its elements will be arranged vertically */
+  padding: .5rem .75rem;
+  margin-inline: -.75rem;
+  color: inherit; /* uses same color as its parent element */
+  text-decoration: none; /* removes underlining from link*/
+  border-radius: .25rem; /* curves corners*/
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background: #444;
+}
+
+main {
+  flex: 1;
+  padding: 2rem;
+}
+
+/* --- tiny helper for a header bar (optional) ----------------- */
+.header {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}

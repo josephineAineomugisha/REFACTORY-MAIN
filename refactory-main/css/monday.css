@@ -1,0 +1,15 @@
+p {
+    color: chocolate; 
+    text-align: center;
+     backdrop-filter: blur(10px);
+    /* this is how to add a comment in css */
+}
+
+ body {
+    background-image: url(/imagesss/man\ u.png);
+    background-repeat: repeat-x;
+    background-position: 200px ;
+ }
+
+/*-you can do it to a particular div if needed also using id with # or class with . */
+

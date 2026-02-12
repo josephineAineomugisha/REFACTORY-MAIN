@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create+Connect</title>
+    <style>
+        body {
+            background-color: rgb(236, 236, 225);
+            font-family: 'Montserrat', sans-serif;
+
+        }
+
+#first-sect {
+    text-align: center;
+            color: rgb(236, 236, 225);
+            margin: 10px;
+}
+
+        h1 {
+            text-align: center;
+            font-size: xx-large;
+            border: 20px solid blueviolet;
+            background-color: blueviolet;
+            color: rgb(236, 236, 225);
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+            margin: 10px;
+            padding: 20px;
+        }
+h2 {
+    background-color: orange;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    padding: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+
+h1,h2 {
+    margin: 0;
+}
+
+#second-sect {
+    background-color: rgb(149, 255, 255);
+    padding: 40px;
+    margin-top: 20px;
+    padding-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 10px;
+    padding-bottom: 10px;
+    font-size: large; 
+}
+
+#info2 {
+    text-align: center;
+    font-size: large;
+}
+
+#box1 {
+    background-color: orange;
+    padding: 10px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    color: rgb(236, 236, 225);
+    border-radius: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+h4 {
+    font-size: larger;
+}
+
+#form {
+    background-color: rgb(157, 237, 157);
+    padding: 10px;
+    padding-top: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+#form, #box1 {
+    margin: 10px;
+}
+
+#Register {
+    color: rgb(0, 88, 0);
+}
+
+label {
+    padding: 5px;
+}
+
+input {
+padding: 5px;
+border-radius: 5px;
+border: rgb(0, 88, 0) solid;
+border-width: 1px;
+}
+
+button {
+
+    padding: 5px;
+    margin-left: 8px;
+    background-color: rgb(20, 194, 43);
+    border-radius: 5px;
+    padding: 5px;
+    color: white;
+}
+
+
+
+
+    </style>
+</head>
+
+<body>
+    <section id="first-sect">
+        <h1>
+            <!--Don't wrap text inside a h1 with a p that's invalid-->
+            <p id="big-text">CREATE + CONNECT</p>
+        </h1>
+
+        <h2>
+            A free weekend of music, art and tech for 14-19s
+        </h2>
+        <!--should have aligned text centre on css-->
+        
+    </section>
+
+    <section id="second-sect">
+        <h3>
+            <p id="info">
+    July 12-14, 2025
+</p>
+<p id="info">
+    Sunrise Youth Centre, Brixton
+</p>
+<p id="info">
+    Free registration 
+</p>
+<!--never use p inside a h1,h2,h3,h4,h5,h6 insetad use separate h3 tags-->
+<!--also you forgot to use class instead of info-->
+
+<div>
+    
+
+</div>
+    </section>
+
+    <section>
+<p id="info2">
+    From beat-making and podcasting to painting and game design, explore your creativity in our hands-on workshops.
+</p>
+    </section>
+
+    <section id="box1">
+        <h4>
+            Music Production
+        </h4>
+        <p>Learn to create your own tracks</p>
+    </section>
+
+    <section id="form">
+<h4 id="Register">
+Register Your Interest
+</h4>
+
+<form action="Register Your Interest">
+    <label for="Name" id="Name"></label>
+    <input type="text" placeholder="Name" id="Name">
+    <label for="Email" id="Email"></label>
+    <input type="text" name="Email" id="Email" placeholder="Email">
+    <label for="Age" id="Age"></label>
+    <input type="number" name="Age" id="Age" placeholder="Age">
+    <button type="submit">
+        Submit
+    </button>
+</form>
+    </section>
+
+    <footer>
+        <p>
+            Organized by Sunrise Youth Team
+        </p>
+
+        <p>
+            @sunriseyouth
+        </p>
+    </footer>
+</body>
+
+</html>
